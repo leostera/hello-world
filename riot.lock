@@ -1,0 +1,51 @@
+format_version = 1
+
+dependency_hash = "1dc33fa0f491b38d"
+
+[[packages]]
+name = "hello-world"
+root = ""
+provenance = { kind = "workspace" }
+dependencies = [{ name = "colors", version = "0.0.11", sha256 = "9adefd43637c454822928cfd3a1c7a1107c42ccaa6de77c72470da26aa66f023" }, { name = "std", version = "0.0.11", sha256 = "b26e9b3ea28624ecf628116dd640fef5dbee68c749bbedd6a1065de64d705bec" }]
+build_dependencies = []
+dev_dependencies = []
+
+[[packages]]
+name = "std"
+registry = "pkgs.ml"
+version = "0.0.11"
+sha256 = "b26e9b3ea28624ecf628116dd640fef5dbee68c749bbedd6a1065de64d705bec"
+provenance = { kind = "registry", registry = "pkgs.ml" }
+dependencies = [{ name = "actors", version = "0.0.11", sha256 = "f3ba52d7a5d2cb93819e17980b5af589a108b60a9fcbf7bcda9da8907ad44d8e" }, { name = "kernel", version = "0.0.11", sha256 = "f406b30564a95689f79a290d7155a7a675b73f6dfb4be10900ceae20bb73e92f" }]
+build_dependencies = []
+dev_dependencies = []
+
+[[packages]]
+name = "colors"
+registry = "pkgs.ml"
+version = "0.0.11"
+sha256 = "9adefd43637c454822928cfd3a1c7a1107c42ccaa6de77c72470da26aa66f023"
+provenance = { kind = "registry", registry = "pkgs.ml" }
+dependencies = [{ name = "std", version = "0.0.11", sha256 = "b26e9b3ea28624ecf628116dd640fef5dbee68c749bbedd6a1065de64d705bec" }]
+build_dependencies = []
+dev_dependencies = []
+
+[[packages]]
+name = "actors"
+registry = "pkgs.ml"
+version = "0.0.11"
+sha256 = "f3ba52d7a5d2cb93819e17980b5af589a108b60a9fcbf7bcda9da8907ad44d8e"
+provenance = { kind = "registry", registry = "pkgs.ml" }
+dependencies = [{ name = "kernel", version = "0.0.11", sha256 = "f406b30564a95689f79a290d7155a7a675b73f6dfb4be10900ceae20bb73e92f" }]
+build_dependencies = []
+dev_dependencies = []
+
+[[packages]]
+name = "kernel"
+registry = "pkgs.ml"
+version = "0.0.11"
+sha256 = "f406b30564a95689f79a290d7155a7a675b73f6dfb4be10900ceae20bb73e92f"
+provenance = { kind = "registry", registry = "pkgs.ml" }
+dependencies = []
+build_dependencies = []
+dev_dependencies = []
